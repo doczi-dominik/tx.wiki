@@ -1,1 +1,43 @@
-Work-in-progress
+# tx
+Minimalist tasks for CLI - with useful extras!
+
+`tx` is a lightweight but feature-packed CLI todo-list or task manager application. It was inspired by [Steve Losh's *t*](https://stevelosh.com/projects/t), a minimalist tasklist/todo-list manager.
+
+You can find detailed descriptions on all modes and arguments below by following the links.
+
+- [Terminology](Terminology.md)
+- [Configuration Options](ConfigOptions.md)
+	- [`-L`/`--list`](ConfigOptions.md#-l--list)
+	- [`-D`/`--delete-if-empty`](ConfigOptions.md#-d--delete-if-empty)
+	- [`-C`/`--callback`](ConfigOptions.md#-c--callback)
+	- [`-O`/`--offline`](ConfigOptions.md#-o--offline)
+	- [`-R`/`--reckless`](ConfigOptions.md#-r--reckless)
+	- [`-Q`/`--quiet`](ConfigOptions.md#-q--quiet)
+	- [`-U`/`--fallback-sync-url`](ConfigOptions.md#-u--fallback-sync-url)
+- [Output Options](OutputOptions.md)
+	- [`-o`/`--format`](OutputOptions.md#-o--format)
+- [Selectors](Selectors.md)
+- [Active Task Management Mode](TasksMode.md)
+	- [*No actions*](TasksMode.md#no-parameters)
+	- [`-a`/`--add`](TasksMode.md#-a--add)
+	- [`-e`/`--edit`](TasksMode.md#-e--edit)
+	- [`-f`/`--finish`](TasksMode.md#-f--finish)
+	- [`-r`/`--remove`](TasksMode.md#-r--remove)
+	- [`-w`/`--wipe`](TasksMode.md#-w--wipe)
+	- [`-c`/`--complete`](TasksMode.md#-c--complete)
+- [Finished Task Management Mode](DoneMode.md)
+	- [`-r`/`--restore`](DoneMode.md#-r--restore)
+	- [`-a`/`--restore-all`](DoneMode.md#-a--restore-all)
+	- [`-d`/`--delete`](DoneMode.md#-d--delete)
+	- [`-w`/`--wipe`](DoneMode.md#-w--wipe)
+- [Syncing](Syncing.md)
+	- [Implementing a Sync service](Syncing.md#implementing-a-sync-service)
+- [Syncfile Management Mode](#SyncMode.md)
+	- [`enable`](SyncMode.md#enable)
+		- [`syncID`](SyncMode.md#enasync)
+		- [`-u`/`--sync-url`](SyncMode.md#-u--sync-url)
+	- [`disable`](SyncMode.md#disable)
+	- [`free`](SyncMode.md#free)
+		- [`syncID`](SyncMode.md#freesync)
+	- [`now`](SyncMode.md#now)
+	- [`switch`](SyncMode.md#switch)
