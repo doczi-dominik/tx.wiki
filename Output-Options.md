@@ -3,12 +3,12 @@ Output Options are options which influence how `tx` prints to `STDOUT`. Like Con
 ## `-o`/`--format`
 
 By using this option, you can specify how a task looks when printed by `tx` using placeholders. The following placeholder values can be used:
-    - `{index}`: A task's index in its tasklist.
-    - `{task}`: A task's text field.
-    - `{creationDate}`: The date the task was created in `YYYY/mm/dd` format.
-    - `{creationTime}`: The time the task was created in `HH:MM` format.
-    - `{finishedDate}`: The date the task was last marked as finished in `YYYY/mm/dd` format.
-    - `{finishedTime}`: The time the task was last marked as finished in `HH:MM` format.
+- `{index}`: A task's index in its tasklist.
+- `{task}`: A task's text field.
+- `{creationDate}`: The date the task was created in `YYYY/mm/dd` format.
+- `{creationTime}`: The time the task was created in `HH:MM` format.
+- `{finishedDate}`: The date the task was last marked as finished in `YYYY/mm/dd` format.
+- `{finishedTime}`: The time the task was last marked as finished in `HH:MM` format.
 
 To use these "reserved" words in the output, simply double the braces.
 
