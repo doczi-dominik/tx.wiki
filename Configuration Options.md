@@ -1,5 +1,3 @@
-# Configuration Options
-
 Configurations options are options which are understood and used by all modes of `tx`. One would generally set these options in a shell alias and forget about them.
 
 ## `-L`/`--list`

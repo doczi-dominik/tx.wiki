@@ -1,5 +1,3 @@
-# Terminology
-
 Here is a list of common phrases used throughout this Wiki, the README page and in the source code itself.
 
 - **Task**: An entry consisting of (at minimum) some plaintext. Additional components:
@@ -30,4 +28,4 @@ Here is a list of common phrases used throughout this Wiki, the README page and 
     - **Syncfile**: A Syncing information file is used to persist the parameters above. The path to a Syncfile is derived from its corresponding Taskfile's path.
 
 - **Callback**: A user-specified shell command called after a successful saving operation.
-- **Selectors**: See [Selectors page](Selectors.md).
+- **Selectors**: See [Selectors page](Selectors).

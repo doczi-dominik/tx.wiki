@@ -1,5 +1,3 @@
-# Output Options
-
 Output Options are options which influence how `tx` prints to `STDOUT`. Like Configuration Options, these are understood globally by all modes of `tx` and should be set in an alias or similar.
 
 ## `-o`/`--format`

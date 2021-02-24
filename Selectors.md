@@ -1,5 +1,3 @@
-# Selectors
-
 Selectors provide a quick and versatile way of selecting specific tasks from a tasklist. Selectors are used in various actions in both active and finished task management modes.
 
 Tasks are paired with an **index** starting from 1 in the order that they are loaded. These indexes are fixed to their tasks until all operations complete. This means that you do not have to worry about "leaving gaps" when executing multiple actions.

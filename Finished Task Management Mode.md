@@ -1,4 +1,4 @@
-# Finished Task Management Mode - `done` Mode
+# `done` Mode
 
 The Finished Task Management Mode (or `done` mode) can be accessed by specifying `done` as the first parameter to `tx`:
 

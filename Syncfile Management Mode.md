@@ -1,4 +1,4 @@
-# Syncfile Management Mode - `sync` Mode
+# `sync` Mode
 
 `sync` mode is used for all operations concerning syncing and editing a syncfile. Unlike other modes, `sync` mode does not use *actions*, but *subcommands*.
 

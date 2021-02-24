@@ -1,5 +1,3 @@
-# Syncing
-
 `tx` features a simple system for keeping tasklists up-to-date amongst multiple `tx` clients. Syncing is achieved using two components:
 
 - **Sync service:** An HTTP server responsible for storage and communication with `tx`.

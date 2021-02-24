@@ -1,4 +1,4 @@
-# Active Tasks Management Mode - `tasks` mode
+# `tasks` mode
 
 Active Tasks Management Mode (or `tasks` mode) is invoked by passing `tasks` as the first parameter to `tx`:
 
