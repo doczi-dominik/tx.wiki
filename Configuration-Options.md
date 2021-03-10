@@ -58,7 +58,7 @@ W: Local tasklist is newer than the synced one. Uploading local tasklist.
 
 ## `-U`/`--fallback-sync-url`
 
-This option specifies the Sync URL to use when a tasklist has no explicitely configured option. By default, the fallback Sync URL points to [JSON Blob](https://jsonblob.com/api/jsonBlob/).
+This option specifies the Sync URL to use when a tasklist has no explicitely configured option. By default, the fallback Sync URL field is empty.
 
 ### Examples
 
